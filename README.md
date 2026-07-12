@@ -6,6 +6,10 @@
 
 > Build a **standalone MCP Server** that lets AI models query your cloud services’ health status over the public internet in a **standard way**—using **HTTP + SSE**, the MCP lifecycle (**Initialize** + **Handshake**), a `check_api_status` tool, and **multi-client session management**.
 
+## Challenge Results
+
+The challenge has been evaluated. See the [final leaderboard and assessment report](./challenge-result.md), or read the [Persian report](./challenge-result.fa.md).
+
 ---
 
 ## Table of Contents
@@ -13,6 +17,7 @@
 * [Standalone MCP Health Check Server (ASP.NET Core)](#standalone-mcp-health-check-server-aspnet-core)
 
   * [Table of Contents](#table-of-contents)
+  * [Challenge Results](#challenge-results)
   * [Requirements](#requirements)
   * [Problem Description](#problem-description)
   * [Rules and Constraints](#rules-and-constraints)

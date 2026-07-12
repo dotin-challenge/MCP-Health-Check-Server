@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "8FN76Z7cGfk=",
+  "success": true,
+  "projectFilePath": "D:\\project\\MCP-Health-Check-Server\\solutions\\C#\\y.keramat\\src\\src.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\y.keramat\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "C:\\Users\\y.keramat\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
